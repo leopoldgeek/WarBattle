@@ -2,29 +2,20 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>War Battle</title>
+    <title>War Battle - Matériel</title>
 
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: Arial;
             margin: 0;
             background: linear-gradient(120deg, #1e1e2f, #2c2c54);
             color: white;
         }
 
         header {
-            background-color: #111;
+            background: #111;
             padding: 15px;
             text-align: center;
-            box-shadow: 0 0 10px black;
-        }
-
-        h1 {
-            margin: 0;
-        }
-
-        nav {
-            margin-top: 10px;
         }
 
         nav a {
@@ -32,7 +23,6 @@
             margin: 0 10px;
             text-decoration: none;
             font-weight: bold;
-            transition: 0.3s;
         }
 
         nav a:hover {
@@ -41,32 +31,41 @@
 
         main {
             padding: 20px;
-            animation: fadeIn 1s ease-in;
+            animation: fadeIn 1s;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.05);
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 5px solid #00d4ff;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            border-left: 5px solid #ff4d4d;
         }
 
         footer {
-            background-color: #111;
+            background: #111;
             text-align: center;
             padding: 10px;
-            margin-top: 20px;
         }
 
-        /* Animation */
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {opacity:0;}
+            to {opacity:1;}
         }
 
-        /* Bouton stylé */
         .btn {
             background: #00d4ff;
             border: none;
-            padding: 10px 15px;
-            color: black;
-            font-weight: bold;
+            padding: 10px;
             cursor: pointer;
+            font-weight: bold;
             border-radius: 5px;
-            transition: 0.3s;
         }
 
         .btn:hover {
@@ -89,22 +88,29 @@
 </header>
 
 <main>
-    <h2>Bienvenue sur le site de War Battle</h2>
+    <h2>🧰 Matériel du jeu</h2>
 
-    <p>
-        Le jeu de War Battle est un jeu qui a été créé par deux ados, Léopold BONIN et Lucas GOICHONS.
-        Ce sont deux potes qui ont pensé et réalisé le jeu avec une imprimante 3D.
-    </p>
+    <div class="card">
+        <h3>🃏 Cartes</h3>
+        <p>Le jeu contient plusieurs cartes avec différentes puissances et capacités spéciales.</p>
+    </div>
 
-    <h2>Comment ?</h2>
+    <div class="card">
+        <h3>🎲 Plateau</h3>
+        <p>Un plateau de jeu imprimé en 3D permet de poser les cartes et organiser les combats.</p>
+    </div>
 
-    <p>
-        Lucas a imaginé et conçu en 3D sur son logiciel pour ensuite l'imprimer avec son imprimante.
-        Léopold, lui, a créé les cartes et le site web.
-        Les règles ont été inventées ensemble 😊
-    </p>
+    <div class="card">
+        <h3>⚔️ Pions</h3>
+        <p>Des pions représentent les joueurs ou unités sur le terrain.</p>
+    </div>
 
-    <button class="btn" onclick="message()">Clique ici 😎</button>
+    <div class="card">
+        <h3>🧠 Règles imprimées</h3>
+        <p>Un guide pour comprendre facilement le fonctionnement du jeu.</p>
+    </div>
+
+    <button class="btn" onclick="info()">Voir info bonus</button>
 </main>
 
 <footer>
@@ -112,9 +118,9 @@
 </footer>
 
 <script>
-    function message() {
-        alert("Bienvenue sur War Battle 🔥 !");
-    }
+function info() {
+    alert("💡 Tout le matériel peut être imprimé en 3D !");
+}
 </script>
 
 </body>
